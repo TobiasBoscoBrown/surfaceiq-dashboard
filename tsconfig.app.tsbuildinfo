@@ -1,1 +1,0 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/Charts.tsx","./src/components/CompetitorTable.tsx","./src/components/KpiCards.tsx","./src/components/PromptTable.tsx","./src/components/Sidebar.tsx","./src/components/Sparkline.tsx","./src/components/Topbar.tsx","./src/components/ui.tsx","./src/data/mockData.ts"],"version":"5.9.3"}
